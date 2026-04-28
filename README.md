@@ -1,6 +1,6 @@
 # PelletEye - A study on fish feeding and ocean currents
 
-Living in Bergen, surrounded by the aquaculture industry, which sparked my curiosity about how data is used to manage sea sites. With my background in Bioinformatics, I wanted to see if I could use my personal learning time to explore a topic I’ve heard much about: the relationship between ocean currents and feeding. This project is my way of practicing how to use data to understand when environmental conditions might make feeding more challenging.
+Since moving to Bergen, I have been surrounded by the aquaculture industry, which has sparked my curiosity about how data is used to manage sea sites. With my background in Bioinformatics, I wanted to see if I could use my personal learning time to explore a topic I’ve heard much about: the relationship between ocean currents and feeding. This project is my way of practicing how to use data to understand when environmental conditions might make feeding more challenging.
 
 ### Why I started this project
 As I've been learning about the Norwegian salmon industry, I found it fascinating that feed is such a major part of the operations. Since I am new to the field, I was curious: how do environmental factors like currents actually affect the feeding process?
